@@ -1,0 +1,1 @@
+# Blog Home Projesi (Figma) Bu Repo'da

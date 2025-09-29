@@ -1,0 +1,380 @@
+* {
+  font-family: "system-ui";
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 1440px;
+}
+
+/* Header Start */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 165px;
+  padding-block: 30px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Header End */
+
+.container {
+  width: 1440px;
+}
+
+/* ============================
+   Featured Articles - Primary Start
+============================ */
+.main-content {
+  padding-inline: 165px;
+  margin-block: 80px;
+  display: inline-block;
+}
+
+.main-content h3 {
+  margin-top: 80px;
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.main-content hr {
+  border: 1px solid #eaeaea;
+  margin-bottom: 40px;
+}
+
+.featured-article-primary {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 56px 24px;
+}
+
+.beach-card {
+  width: 354px;
+}
+
+.beach-card h4 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.beach-card a {
+  font-size: 14px;
+  color: #52647C;
+  line-height: 24px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.beach-card-img {
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.author a,
+span,
+time {
+  font-size: 14px;
+  color: #52647c;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.author img {
+  border-radius: 15px;
+}
+
+/* ============================
+   Featured Articles - Primary End
+============================ */
+
+/* ============================
+   Featured Card - Start
+============================ */
+
+.featured-card {
+  background-color: #212121;
+  border-radius: 12px;
+  margin-inline: 165px;
+  margin-block: 56px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.keyboaard-img {
+  padding-block: 57px 32px;
+}
+
+.featured-link {
+  padding: 4px 24px;
+  text-decoration: none;
+  color: #fff;
+  background-color: #0d6efd;
+  border-radius: 3px;
+  margin-bottom: 16px;
+  display: inline-block;
+}
+
+.featured-card-text {
+  padding: 145px 144px 64px 64px;
+}
+
+.featured-card-text h3 {
+  font-size: 30px;
+  margin-bottom: 16px;
+  color: #fff;
+}
+
+.author-meta a,
+span,
+time {
+  font-size: 14px;
+  color: #fff;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.publish-time-white{
+  color: #fff;
+}
+
+.author-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.author-meta img {
+  border-radius: 15px;
+}
+
+/* ============================
+   Featured Card - End
+============================ */
+
+/* ============================
+   Featured Articles - Secondary Start
+============================ */
+
+.secondary-content {
+  margin-inline: 165px;
+  margin-bottom: 80px;
+  display: inline-block;
+  width: 1110px;
+}
+
+.secondary-content h3 {
+  margin-top: 80px;
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.secondary-content hr {
+  border: 1px solid #eaeaea;
+  margin-bottom: 40px;
+}
+
+.featured-article-secondary {
+  width: 1030px;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.beach-card-secondary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+
+.beach-card-text {
+  width: 553px;
+}
+
+.beach-card-text h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.author-secondary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.author-secondary a,
+span,
+time {
+  font-size: 14px;
+  color: #52647c;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.author-secondary img {
+  border-radius: 15px;
+}
+
+.beach-card-text a {
+  font-size: 14px;
+  color: #52647c;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.beach-card-img-secondary {
+  border-radius: 12px;
+}
+
+.featured-link-secondary-div {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.featured-link-secondary {
+  padding: 16px 72px;
+  text-decoration: none;
+  color: #fff;
+  background-color: #0d6efd;
+  border-radius: 3px;
+  display: inline-block;
+  font-weight: 600;
+  width: 272px;
+}
+
+/* ============================
+   Featured Articles - Secondary End
+============================ */
+
+/* ============================
+   Incredible Deals - Section Start
+============================ */
+
+.incredible-deals {
+  background-image: url("/assets/images/call-to-action.jpg");
+  background-repeat: no-repeat;
+  margin-inline: 165px;
+  margin-bottom: 120px;
+  padding: 76px 342px;
+}
+
+.incredible-deals-content {
+  text-align: center;
+}
+
+.incredible-deals-content h3 {
+  font-size: 40px;
+  color: #fff;
+  font-weight: 700;
+  line-height: 40px;
+  margin-bottom: 25px;
+}
+
+.incredible-deals-content img {
+  margin-bottom: 11px;
+}
+
+.incredible-deals-content p {
+  font-size: 12px;
+  color: #fff;
+}
+
+/* ============================
+   Incredible Deals - Section End
+============================ */
+
+/* ============================
+   Footer - Start
+============================ */
+
+footer hr {
+  border: 1px solid #eaeaea;
+}
+
+.footer-section {
+  width: 1110px;
+  margin: 72px 165px;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section li {
+  margin-bottom: 8px;
+}
+
+.footer-link-title {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.footer-section a {
+  text-decoration: none;
+  color: #807e7e;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.update-input {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 24px;
+}
+
+.footer-bottom {
+  width: 1110px;
+  margin: 24px 165px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom span {
+  color: #807e7e;
+  font-size: 14px;
+}
+
+.social-media{
+  display: flex;
+  gap: 40px;
+}
+
+
+/* ============================
+   Footer - End
+============================ */
